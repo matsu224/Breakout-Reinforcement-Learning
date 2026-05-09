@@ -67,7 +67,7 @@ AIに学習させるため、ゲームを以下の通り定式化しました（
 
 - ゲームのベース環境: 『ゲーム作りで楽しく学ぶPythonのきほん』（森 巧尚 著）
 
-##参考
+## 参考
 
 - https://qiita.com/Hironsan/items/56f6c0b2f4cfd28dd906
 - https://qiita.com/God_KonaBanana/items/dc5090899321bd0d6709
